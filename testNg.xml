@@ -3,7 +3,7 @@
 <suite name="Suite1" verbose="1">
     <test name="TestNg1">
         <classes>
-            <class name="org.example.Selenium_ATB15x_05"/>
+            <class name="org.example.Selenium_ATB15x_04"/>
         </classes>
     </test>
 </suite>
