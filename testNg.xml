@@ -2,8 +2,8 @@
 
 <suite name="Suite1" verbose="1">
     <test name="TestNg1">
-        <packages>
-            <package name="org.example.Selenium_ATB15x_05"/>
-        </packages>
+        <classes>
+            <class name="org.example.Selenium_ATB15x_05"/>
+        </classes>
     </test>
 </suite>
