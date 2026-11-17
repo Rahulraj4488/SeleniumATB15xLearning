@@ -5,7 +5,7 @@
         <classes>
             <class name="org.example.Selenium_ATB15x_03">
                 <methods>
-                    <include name="test_selenium_01"/>
+                    <include name="test_selenium_03"/>
                 </methods>
             </class>
             <class name="org.example.Selenium_ATB15x_04">
