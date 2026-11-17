@@ -3,14 +3,14 @@
 <suite name="All Test Suite">
     <test verbose="2" preserve-order="true" name="E:/LearningSeleniumATB15x/LearningSeleniumATB15x">
         <classes>
-            <class name="org.example.Selenium_ATB15x_01">
+            <class name="org.example.Selenium_ATB15x_03">
                 <methods>
                     <include name="test_selenium_01"/>
                 </methods>
             </class>
             <class name="org.example.Selenium_ATB15x_04">
                 <methods>
-                    <include name="test_selenium_02"/>
+                    <include name="test_selenium_01"/>
                 </methods>
             </class>
         </classes>
