@@ -1,9 +1,2 @@
-<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-
-<suite name="Suite1" verbose="1">
-    <test name="TestNg1">
-        <classes>
-            <class name="org.example.Selenium_ATB15x_04"/>
-        </classes>
-    </test>
-</suite>
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd"><suite name="All Test Suite"><test verbose="2" preserve-order="true" name="E:/LearningSeleniumATB15x/LearningSeleniumATB15x"><classes><class name="org.example.Selenium_ATB15x_03"><methods><include name="test_selenium_01"/></methods></class><class name="org.example.Selenium_ATB15x_04"><methods><include name="test_selenium_01"/></methods></class></classes></test></suite>
