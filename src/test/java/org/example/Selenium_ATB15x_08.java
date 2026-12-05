@@ -4,8 +4,13 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.Assert;
+import org.testng.Assert.*;
 import org.testng.annotations.Test;
+
+import java.time.Duration;
 
 public class Selenium_ATB15x_08 {
 
@@ -31,7 +36,15 @@ public class Selenium_ATB15x_08 {
         loginButton.click();
 
         //Step 4 - Verification of wrong password entered message
-        WebElement errorMessage = driver.findElement((By.id("js-notification-box-msg")));
+        WebElement errorMessage = driver.findElement((By.className("notification-box-description")));
+
+        By errorMessageLocator = By.className("notification-box-description");
+        String expectedErrorMessage = "Your email, password, IP address or location did not match";
+        new WebDriverWait(driver, Duration.ofSeconds(10))
+                .until(ExpectedConditions.textToBePresentInElementLocated(
+                        errorMessageLocator, expectedErrorMessage));
+
+        
         String actualErrorMessage = errorMessage.getText();
         Assert.assertEquals(actualErrorMessage, "Your email, password, IP address or location did not match");
         System.out.println("Error message displayed: " + actualErrorMessage);
