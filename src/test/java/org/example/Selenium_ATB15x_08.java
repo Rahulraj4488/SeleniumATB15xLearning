@@ -4,6 +4,7 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.Assert;
 import org.testng.annotations.Test;
 
 public class Selenium_ATB15x_08 {
@@ -29,6 +30,10 @@ public class Selenium_ATB15x_08 {
         WebElement loginButton = driver.findElement(By.id("js-login-btn"));
         loginButton.click();
 
-
-    }
+        //Step 4 - Verification of wrong password entered message
+        WebElement errorMessage = driver.findElement((By.id("js-notification-box-msg")));
+        String actualErrorMessage = errorMessage.getText();
+        Assert.assertEquals(actualErrorMessage, "Wrong password entered", "Error message does not match expected value.");
+        System.out.println("Error message displayed: " + actualErrorMessage);
+            }
 }
