@@ -21,6 +21,13 @@ public class Selenium_ATB15x_08 {
         WebElement emailInput = driver.findElement(By.id("login-username"));
         emailInput.sendKeys("admin@admin.com");
 
+        //Step2 - Find the password input field and enter the password as admin
+        WebElement passwordInput = driver.findElement(By.id("login-password"));
+        passwordInput.sendKeys("admin");
+
+        //Step3 - Find the login button and click on it
+        WebElement loginButton = driver.findElement(By.id("js-login-btn"));
+        loginButton.click();
 
 
     }
