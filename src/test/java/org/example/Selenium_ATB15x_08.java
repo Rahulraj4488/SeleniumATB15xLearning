@@ -33,7 +33,7 @@ public class Selenium_ATB15x_08 {
         //Step 4 - Verification of wrong password entered message
         WebElement errorMessage = driver.findElement((By.id("js-notification-box-msg")));
         String actualErrorMessage = errorMessage.getText();
-        Assert.assertEquals(actualErrorMessage, "Wrong password entered", "Error message does not match expected value.");
+        Assert.assertEquals(actualErrorMessage, "Your email, password, IP address or location did not match");
         System.out.println("Error message displayed: " + actualErrorMessage);
 
         //Step5 -- Quit the browser
