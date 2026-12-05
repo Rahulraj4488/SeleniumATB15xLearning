@@ -35,5 +35,8 @@ public class Selenium_ATB15x_08 {
         String actualErrorMessage = errorMessage.getText();
         Assert.assertEquals(actualErrorMessage, "Wrong password entered", "Error message does not match expected value.");
         System.out.println("Error message displayed: " + actualErrorMessage);
+
+        //Step5 -- Quit the browser
+        driver.quit();
             }
 }
