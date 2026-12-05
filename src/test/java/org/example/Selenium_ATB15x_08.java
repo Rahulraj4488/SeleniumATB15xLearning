@@ -14,5 +14,8 @@ public class Selenium_ATB15x_08 {
         driver.get("https://vwo.com/");
         driver.manage().window().maximize();
 
+        //Locators
+
+
     }
 }
