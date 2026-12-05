@@ -36,6 +36,7 @@ public class Selenium_ATB15x_08 {
         loginButton.click();
 
         //Step 4 - Verification of wrong password entered message
+
         WebElement errorMessage = driver.findElement((By.className("notification-box-description")));
 
 //        By errorMessageLocator = By.className("notification-box-description");
@@ -44,7 +45,7 @@ public class Selenium_ATB15x_08 {
 //                .until(ExpectedConditions.textToBePresentInElementLocated(
 //                        errorMessageLocator, expectedErrorMessage));
 
-        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
+
 
         
         String actualErrorMessage = errorMessage.getText();
