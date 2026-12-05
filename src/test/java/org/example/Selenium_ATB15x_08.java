@@ -38,11 +38,13 @@ public class Selenium_ATB15x_08 {
         //Step 4 - Verification of wrong password entered message
         WebElement errorMessage = driver.findElement((By.className("notification-box-description")));
 
-        By errorMessageLocator = By.className("notification-box-description");
-        String expectedErrorMessage = "Your email, password, IP address or location did not match";
-        new WebDriverWait(driver, Duration.ofSeconds(10))
-                .until(ExpectedConditions.textToBePresentInElementLocated(
-                        errorMessageLocator, expectedErrorMessage));
+//        By errorMessageLocator = By.className("notification-box-description");
+//        String expectedErrorMessage = "Your email, password, IP address or location did not match";
+//        new WebDriverWait(driver, Duration.ofSeconds(10))
+//                .until(ExpectedConditions.textToBePresentInElementLocated(
+//                        errorMessageLocator, expectedErrorMessage));
+
+        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
 
         
         String actualErrorMessage = errorMessage.getText();
