@@ -13,14 +13,14 @@ public class Selenium_ATB15x_08 {
         // Driver Managing
 
         WebDriver driver = new ChromeDriver();
-        driver.get("https://vwo.com/");
+        driver.get("https://app.wingify.com/#/login");
         driver.manage().window().maximize();
 
         //Locators
         //Step1 - Find the email input field and enter the email address as admin@admin.com
-        WebElement emailInput = driver.findElement(By.id("email"));
-        emailInput.sendKeys("adin@admin.com");
-        
+        WebElement emailInput = driver.findElement(By.id("login-username"));
+        emailInput.sendKeys("admin@admin.com");
+
 
 
     }
