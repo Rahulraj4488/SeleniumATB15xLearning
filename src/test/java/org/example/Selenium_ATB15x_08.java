@@ -12,10 +12,12 @@ import org.testng.annotations.Test;
 
 import java.time.Duration;
 
+import static org.testng.Assert.assertEquals;
+
 public class Selenium_ATB15x_08 {
 
     @Test
-    public void app_vwo() {
+    public void app_vwo() throws InterruptedException {
         // Driver Managing
 
         WebDriver driver = new ChromeDriver();
@@ -35,9 +37,13 @@ public class Selenium_ATB15x_08 {
         WebElement loginButton = driver.findElement(By.id("js-login-btn"));
         loginButton.click();
 
+        //Wait for some time to allow the error message to appear
+        Thread.sleep(10000);
+
         //Step 4 - Verification of wrong password entered message
 
         WebElement errorMessage = driver.findElement((By.className("notification-box-description")));
+        System.out.println("Error message displayed: " + errorMessage.getText());
 
 //        By errorMessageLocator = By.className("notification-box-description");
 //        String expectedErrorMessage = "Your email, password, IP address or location did not match";
@@ -45,12 +51,9 @@ public class Selenium_ATB15x_08 {
 //                .until(ExpectedConditions.textToBePresentInElementLocated(
 //                        errorMessageLocator, expectedErrorMessage));
 
+        //String actualErrorMessage = errorMessage.getText();
+        assertEquals(errorMessage.getText(), "Your email, password, IP address or location did not match");
 
-
-        
-        String actualErrorMessage = errorMessage.getText();
-        Assert.assertEquals(actualErrorMessage, "Your email, password, IP address or location did not match");
-        System.out.println("Error message displayed: " + actualErrorMessage);
 
         //Step5 -- Quit the browser
         driver.quit();
