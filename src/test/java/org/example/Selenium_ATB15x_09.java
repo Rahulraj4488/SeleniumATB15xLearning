@@ -1,5 +1,6 @@
 package org.example;
 
+import io.qameta.allure.Description;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -7,6 +8,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.annotations.Test;
 
 public class Selenium_ATB15x_09 {
+    @Description("This test case is to verify the link text functionality on the VWO login page")
     @Test
     public void app_vwo_linkText() throws InterruptedException {
 
