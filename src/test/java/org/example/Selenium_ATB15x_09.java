@@ -26,5 +26,8 @@ public class Selenium_ATB15x_09 {
         WebElement startFreeTrialPartialMatch = driver.findElement(By.partialLinkText("free"));
         startFreeTrialPartialMatch.click();
 
+        //close the browser
+        driver.quit();
+
     }
 }
