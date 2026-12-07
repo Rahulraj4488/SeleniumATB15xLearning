@@ -19,8 +19,12 @@ public class Selenium_ATB15x_09 {
         driver.manage().window().maximize();
 
         //Click on the text in html
-        WebElement startFreeTrialFullMatch = driver.findElement(By.linkText("Start a free trial"));
-        startFreeTrialFullMatch.click();
+//        WebElement startFreeTrialFullMatch = driver.findElement(By.linkText("Start a free trial"));
+//        startFreeTrialFullMatch.click();
+
+        //click on the text in html with partial match
+        WebElement startFreeTrialPartialMatch = driver.findElement(By.partialLinkText("free"));
+        startFreeTrialPartialMatch.click();
 
     }
 }
