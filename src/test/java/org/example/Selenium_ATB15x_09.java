@@ -1,0 +1,24 @@
+package org.example;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.Test;
+
+public class Selenium_ATB15x_09 {
+    @Test
+    public void app_vwo_linkText() throws InterruptedException {
+
+        // Driver Managing
+
+        WebDriver driver = new ChromeDriver();
+        driver.get("https://app.wingify.com/#/login");
+        driver.manage().window().maximize();
+
+        //Click on the text in html
+        WebElement startFreeTrialFullMatch = driver.findElement(By.linkText("Start a free trial"));
+        startFreeTrialFullMatch.click();
+
+    }
+}
