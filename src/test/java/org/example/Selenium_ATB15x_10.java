@@ -9,6 +9,8 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
+import static org.testng.Assert.assertEquals;
+
 public class Selenium_ATB15x_10 {
 
     @Owner("Rahul Kumar Thakur")
@@ -44,6 +46,10 @@ public class Selenium_ATB15x_10 {
         //click on the create a free trial  button
         WebElement createFreeTrialButton = driver.findElement(By.tagName("button"));
         createFreeTrialButton.click();
+
+        //error message validation
+        WebElement error_message = driver.findElement(By.className("invalid-reason"));
+        assertEquals(error_message.getText(), "admin.com doesn't look like a business domain. Please use your business email.");
 
 
     }
