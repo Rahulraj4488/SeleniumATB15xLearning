@@ -29,8 +29,10 @@ public class Selenium_ATB15x_11 {
 
         //button click on the login button using xpath locator
         WebElement login_button = driver.findElement(By.xpath("//button[@type=\"submit\"]"));
-        ////button[@class="oxd-button oxd-button--medium oxd-button--main orangehrm-login-button"]
+        //button[@class="oxd-button oxd-button--medium oxd-button--main orangehrm-login-button"]
         login_button.click();
 
+        // Close the browser
+        driver.quit();
     }
 }
