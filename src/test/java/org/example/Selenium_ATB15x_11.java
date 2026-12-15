@@ -21,11 +21,11 @@ public class Selenium_ATB15x_11 {
 
         //username enter in the text box using xpath locator
         WebElement username_textbox = driver.findElement(By.xpath("//input[@name = \"username\"]"));
-        username_textbox .sendKeys("Admin");
+        username_textbox .sendKeys("admin");
 
         //password enter in the text box using xpath locator
         WebElement password_textbox = driver.findElement(By.xpath("//input[@name = \"password\"]"));
-        password_textbox.sendKeys("admin123");
+        password_textbox.sendKeys("Hacker@4321");
 
         //button click on the login button using xpath locator
         WebElement login_button = driver.findElement(By.xpath("//button[@type=\"submit\"]"));
