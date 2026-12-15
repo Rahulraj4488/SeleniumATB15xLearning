@@ -12,12 +12,13 @@ public class Selenium_ATB15x_11 {
     @Owner("Rahul Kumar Thakur")
     @Description("This test case is to verify the link text functionality on the OrangeHRM login page")
     @Test
-    public void OrangeHRM() {
+    public void OrangeHRM() throws InterruptedException {
 
         // Driver Managing
         WebDriver driver = new ChromeDriver();
         driver.get("https://awesomeqa.com/hr/web/index.php/auth/login ");
         driver.manage().window().maximize();
+        Thread.sleep(5000);
 
         //username enter in the text box using xpath locator
         WebElement username_textbox = driver.findElement(By.xpath("//input[@name = \"username\"]"));
@@ -31,6 +32,9 @@ public class Selenium_ATB15x_11 {
         WebElement login_button = driver.findElement(By.xpath("//button[@type=\"submit\"]"));
         //button[@class="oxd-button oxd-button--medium oxd-button--main orangehrm-login-button"]
         login_button.click();
+
+        //Wait for some time to allow the page to load
+        Thread.sleep(5000);
 
         // Close the browser
         driver.quit();
