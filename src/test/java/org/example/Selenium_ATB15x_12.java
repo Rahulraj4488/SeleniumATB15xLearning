@@ -54,6 +54,7 @@ public class Selenium_ATB15x_12 {
         commentInput.sendKeys("This is a test comment.");
         WebElement bookAppointmentButton = driver.findElement(By.id("btn-book-appointment"));
         bookAppointmentButton.click();
+        Thread.sleep(5000);
 
 
         //quit
