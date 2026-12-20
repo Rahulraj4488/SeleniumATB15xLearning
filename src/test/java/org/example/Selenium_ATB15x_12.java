@@ -20,8 +20,6 @@ public class Selenium_ATB15x_12 {
         driver.get("https://katalon-demo-cura.herokuapp.com/");
         driver.manage().window().maximize();
 
-        //quit
-        driver .quit();;
 
         //Verification of the title of the page
         String expectedTitle = "CURA Healthcare Service";
@@ -45,6 +43,10 @@ public class Selenium_ATB15x_12 {
         WebElement loginButton = driver.findElement(By.id("btn-login"));
         loginButton.click();
         Thread.sleep(5000);
+
+        //quit
+        driver .quit();
+
 
     }
 }
