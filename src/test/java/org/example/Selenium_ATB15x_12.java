@@ -47,6 +47,16 @@ public class Selenium_ATB15x_12 {
         //quit
         driver .quit();
 
+        //Facility - Tokyo CURA Healthcare Center
+        WebElement medicAid = driver.findElement(By.id("radio_program_medicaid"));
+        medicAid.click();
+        WebElement visitDateInput = driver.findElement(By.id("txt_visit_date"));
+        visitDateInput.sendKeys("12/25/2023");
+        WebElement commentInput = driver.findElement(By.id("txt_comment"));
+        commentInput.sendKeys("This is a test comment.");
+        WebElement bookAppointmentButton = driver.findElement(By.id("btn-book-appointment"));
+        bookAppointmentButton.click();
+
 
     }
 }
