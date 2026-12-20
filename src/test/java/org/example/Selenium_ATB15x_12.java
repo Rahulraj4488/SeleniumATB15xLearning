@@ -62,8 +62,8 @@ public class Selenium_ATB15x_12 {
         Thread.sleep(5000);
 
         // Verify title Page of resulted screen
-        WebElement error_message = driver.findElement(By.className("Please be informed that your appointment has been booked as following:"));
-        assertEquals(error_message.getText(), "Please be informed that your appointment has been booked as following:");
+        WebElement error_message = driver.findElement(By.id("comment"));
+        assertEquals(error_message.getText(), "This is a test comment.");
 
         //quit
 //        driver .quit();
