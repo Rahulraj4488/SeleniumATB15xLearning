@@ -30,7 +30,9 @@ public class Selenium_ATB15x_13 {
     loginButton.click();
     Thread.sleep(5000);
 
-
+//Mooney transfer page
+        WebElement sendMoneyButton = driver.findElement(By.xpath("//a[contains(text(),\"Send money\")]"));
+        sendMoneyButton.click();
 
     }
 }
