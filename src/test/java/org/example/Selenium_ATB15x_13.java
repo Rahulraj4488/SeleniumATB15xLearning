@@ -26,7 +26,7 @@ public class Selenium_ATB15x_13 {
     userName.sendKeys("priya.tester@ttabank.in");
     WebElement password = driver.findElement(By.id("loginPassword"));
     password.sendKeys("Test@123");
-    WebElement loginButton = driver.findElement(By.id("loginButton"));
+    WebElement loginButton = driver.findElement(By.id("loginSubmit"));
     loginButton.click();
     Thread.sleep(5000);
 
