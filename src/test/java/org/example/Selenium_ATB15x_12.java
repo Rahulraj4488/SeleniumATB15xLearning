@@ -59,6 +59,16 @@ public class Selenium_ATB15x_12 {
         bookAppointmentButton.click();
         Thread.sleep(5000);
 
+        // Verify title Page of resulted screen
+       String expectedTitle1 = "Appointment Confirmation";
+       String actualTitle1 = driver.getTitle();
+       if(actualTitle1.equals(expectedTitle1))
+        {
+            System.out.println("Title verification of appointment booked screen is passed. The title is: " + actualTitle);
+        } else {
+        System.out.println("Title verification of appointment booked screen is failed. Expected: " + expectedTitle + ", but got: " + actualTitle);
+    }
+
 
         //quit
 //        driver .quit();
