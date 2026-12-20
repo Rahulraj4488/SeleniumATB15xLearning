@@ -44,7 +44,7 @@ public class Selenium_ATB15x_12 {
         passwordInput.sendKeys("ThisIsNotAPassword");
         WebElement loginButton = driver.findElement(By.id("btn-login"));
         loginButton.click();
-        Thread.sleep(5000)
+        Thread.sleep(5000);
 
     }
 }
