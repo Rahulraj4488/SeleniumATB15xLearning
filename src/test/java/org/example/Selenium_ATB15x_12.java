@@ -44,8 +44,6 @@ public class Selenium_ATB15x_12 {
         loginButton.click();
         Thread.sleep(5000);
 
-        //quit
-        driver .quit();
 
         //Facility - Tokyo CURA Healthcare Center
         WebElement medicAid = driver.findElement(By.id("radio_program_medicaid"));
@@ -57,6 +55,9 @@ public class Selenium_ATB15x_12 {
         WebElement bookAppointmentButton = driver.findElement(By.id("btn-book-appointment"));
         bookAppointmentButton.click();
 
+
+        //quit
+        driver .quit();
 
     }
 }
