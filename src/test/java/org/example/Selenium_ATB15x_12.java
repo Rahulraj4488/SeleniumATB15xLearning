@@ -37,8 +37,14 @@ public class Selenium_ATB15x_12 {
         makeAppointmentButton.click();
         Thread.sleep(5000);
 
-
-
-
+        //Login with valid credentials
+        WebElement userNameInput = driver.findElement(By.id("txt-username"));
+        userNameInput.sendKeys("John Doe");
+        WebElement passwordInput = driver.findElement(By.id("txt-password"));
+        passwordInput.sendKeys("ThisIsNotAPassword");
+        WebElement loginButton = driver.findElement(By.id("btn-login"));
+        loginButton.click();
+        Thread.sleep(5000);
+        
     }
 }
