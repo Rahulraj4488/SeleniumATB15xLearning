@@ -61,9 +61,16 @@ public class Selenium_ATB15x_12 {
         bookAppointmentButton.click();
         Thread.sleep(5000);
 
-        // Verify title Page of resulted screen
-        WebElement error_message = driver.findElement(By.id("comment"));
-        assertEquals(error_message.getText(), "This is a test comment.");
+        // Verify the comment on the appointment confirmation page
+        WebElement comment = driver.findElement(By.id("comment"));
+        String actualComment = comment.getText();
+        String expectedComment = "This is a test comment.";
+        if (actualComment.equals(expectedComment)) {
+            System.out.println("Booking page validation passed: " + actualComment);
+        } else {
+            System.out.println("Booking page verification failed. Expected: " + expectedComment + ", but got: " + actualComment);
+        }
+        assertEquals(actualComment, expectedComment);
 
         //quit
 //        driver .quit();
