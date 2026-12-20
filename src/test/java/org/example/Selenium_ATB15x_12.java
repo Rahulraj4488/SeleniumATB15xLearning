@@ -8,6 +8,8 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.annotations.Test;
 
+import static org.testng.Assert.assertEquals;
+
 public class Selenium_ATB15x_12 {
     @Owner("Rahul Kumar Thakur")
     @Description("This test case is to verify the link text functionality on the OrangeHRM login page")
@@ -60,15 +62,8 @@ public class Selenium_ATB15x_12 {
         Thread.sleep(5000);
 
         // Verify title Page of resulted screen
-       String expectedTitle1 = "Appointment Confirmation";
-       String actualTitle1 = driver.getTitle();
-       if(actualTitle1.equals(expectedTitle1))
-        {
-            System.out.println("Title verification of appointment booked screen is passed. The title is: " + actualTitle);
-        } else {
-        System.out.println("Title verification of appointment booked screen is failed. Expected: " + expectedTitle1 + ", but got: " + actualTitle1);
-    }
-
+        WebElement error_message = driver.findElement(By.className("Please be informed that your appointment has been booked as following:"));
+        assertEquals(error_message.getText(), "Please be informed that your appointment has been booked as following:");
 
         //quit
 //        driver .quit();
