@@ -1,0 +1,28 @@
+package org.example;
+
+import io.qameta.allure.Description;
+import io.qameta.allure.Owner;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.Test;
+
+//TTA BankApplication
+public class Selenium_ATB15x_13 {
+    @Owner("Rahul Kumar Thakur")
+    @Description("This test case is to verify The TTA Bank application login page")
+    @Test
+
+    public void TTA_BankApplication() throws InterruptedException{
+
+        //Managing the driver
+        WebDriver driver = new ChromeDriver();
+        driver.get("https://app.thetestingacademy.com/playwright/tta-bank/");
+        driver.manage().window().maximize();
+
+        //Login page
+
+
+
+
+    }
+}
