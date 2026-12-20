@@ -2,7 +2,9 @@ package org.example;
 
 import io.qameta.allure.Description;
 import io.qameta.allure.Owner;
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.annotations.Test;
 
@@ -20,7 +22,13 @@ public class Selenium_ATB15x_13 {
         driver.manage().window().maximize();
 
         //Login page
-
+    WebElement userName = driver.findElement(By.id("loginEmail"));
+    userName.sendKeys("priya.tester@ttabank.in");
+    WebElement password = driver.findElement(By.id("loginPassword"));
+    password.sendKeys("Test@123");
+    WebElement loginButton = driver.findElement(By.id("loginButton"));
+    loginButton.click();
+    Thread.sleep(5000);
 
 
 
