@@ -66,7 +66,7 @@ public class Selenium_ATB15x_12 {
         {
             System.out.println("Title verification of appointment booked screen is passed. The title is: " + actualTitle);
         } else {
-        System.out.println("Title verification of appointment booked screen is failed. Expected: " + expectedTitle + ", but got: " + actualTitle);
+        System.out.println("Title verification of appointment booked screen is failed. Expected: " + expectedTitle1 + ", but got: " + actualTitle1);
     }
 
 
