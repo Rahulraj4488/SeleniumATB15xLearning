@@ -18,6 +18,18 @@ public class Selenium_ATB15x_12 {
         driver.get("https://katalon-demo-cura.herokuapp.com/");
         driver.manage().window().maximize();
 
+        //quit
+        driver .quit();;
+
+        //Verification of the title of the page
+        String expectedTitle = "CURA Healthcare Service";
+        String actualTitle = driver.getTitle();
+        if (actualTitle.equals(expectedTitle)) {
+            System.out.println("Title verification passed. The title is: " + actualTitle);
+        } else {
+            System.out.println("Title verification failed. Expected: " + expectedTitle + ", but got: " + actualTitle);
+        }
+
 
 
 
