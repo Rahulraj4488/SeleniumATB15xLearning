@@ -2,7 +2,9 @@ package org.example;
 
 import io.qameta.allure.Description;
 import io.qameta.allure.Owner;
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.annotations.Test;
 
@@ -29,6 +31,11 @@ public class Selenium_ATB15x_12 {
         } else {
             System.out.println("Title verification failed. Expected: " + expectedTitle + ", but got: " + actualTitle);
         }
+
+        //Click on make appointment button
+        WebElement makeAppointmentButton = driver.findElement(By.id("btn-make-appointment"));
+        makeAppointmentButton.click();
+        Thread.sleep(5000);
 
 
 
